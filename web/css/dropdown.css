@@ -1,0 +1,103 @@
+.card__menu-wrapper {
+    position: relative;
+}
+
+.card__menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    transition: background .15s;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.card__menu:hover {
+    background: #F0F3ED;
+}
+
+.card-dropdown {
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    width: 180px;
+    background: #FFFFFF;
+    border: 1px solid #E5E9E3;
+    border-radius: 10px;
+    box-shadow: 0 12px 32px rgba(13, 31, 23, 0.12);
+    padding: 6px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-4px);
+    transition: opacity .15s, visibility .15s, transform .15s;
+    z-index: 100;
+}
+
+.card-dropdown.is-open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.card-dropdown__item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #202D29;
+    text-decoration: none;
+    transition: background .1s;
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.card-dropdown__item:hover {
+    background: #F7F8F6;
+    color: #202D29;
+    text-decoration: none;
+}
+
+.card-dropdown__item--danger {
+    color: #B4493E;
+}
+
+.card-dropdown__item--danger:hover {
+    background: #FAEDE9;
+    color: #B4493E;
+}
+
+.card:hover,
+.card:focus-within {
+    z-index: 10;
+    position: relative;
+}
+
+.card__row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.card__meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.card__author {
+    font-size: 11px;
+    color: #75817A;
+    font-weight: 500;
+    white-space: nowrap;
+}

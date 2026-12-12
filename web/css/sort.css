@@ -1,0 +1,45 @@
+.sort-select {
+    width: 230px;
+    height: 44px;
+    box-sizing: border-box;
+    background-color: #FFFFFF;
+    border: 1px solid #E5E9E3;
+    border-radius: 10px;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    color: #202D29;
+    padding: 0 40px 0 16px;
+    cursor: pointer;
+    outline: none;
+    transition: border-color .15s;
+    -webkit-appearance: none !important;
+    -moz-appearance: none !important;
+    appearance: none !important;
+    background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4' stroke='%2375817A' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E") !important;
+    background-repeat: no-repeat !important;
+    background-position: right 14px center !important;
+    background-size: 16px 16px !important;
+    background-color: #FFFFFF !important;
+}
+
+.sort-select::-ms-expand {
+    display: none !important;
+}
+
+.sort-select:hover {
+    border-color: #B9CBBF;
+}
+
+.sort-select:focus {
+    border-color: #286551;
+    box-shadow: 0 0 0 3px rgba(40, 101, 81, 0.08);
+}
+
+.sort-select option {
+    background: #FFFFFF;
+    color: #202D29;
+    font-size: 13px;
+    font-weight: 400;
+    padding: 10px 14px;
+}
